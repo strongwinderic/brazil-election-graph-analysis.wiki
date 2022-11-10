@@ -7,4 +7,14 @@ To check the probability of this tendency on voting counting considering that ra
 
 ![chart](https://user-images.githubusercontent.com/9271579/201225344-c40e98d2-c49d-4cea-b3f2-73a9cf9064c4.gif)
 
+As we can see, the tendency is high uncertainty at the beginning of the counting, and then it stabilizes to a more flat line closer to the final result. It is due to the fact that the more data we have, more close to the final result we are. The linear tendency is something highly improbable to happen.
+
 All previous elections had a similar tendency as can be seen [here](https://github.com/strongwinderic/brazil-election-graph-analysis/wiki/Previous-elections-tendency).
+
+The explanation of how the charts above were generated can be found here (page TBD).
+
+You can run the software and generate the graphs yourself, and the instructions are here (page TBD).
+
+A FAQ can be found here (page TBD).
+
+More on why I question the security of the system of Brazillian elections can be found here (page TBD).
